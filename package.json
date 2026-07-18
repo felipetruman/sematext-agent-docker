@@ -49,7 +49,7 @@
   "homepage": "http://www.sematext.com",
   "dependencies": {
     "@sematext/logagent": "^2.0.159",
-    "adm-zip": "^0.4.13",
+    "adm-zip": "^0.6.0",
     "docker-allcontainers": "^0.7.0",
     "docker-events": "^0.0.2",
     "docker-loghose": "^1.6.4",
